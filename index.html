@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HitMacros – Support</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg:#000;
+      --fg:#fff;
+      --fg-muted:rgba(255,255,255,.75);
+      --primary:#22c55e; /* emerald */
+      --max-width: 720px;
+      --gap:1.5rem;
+      --radius:12px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;background:var(--bg);color:var(--fg);font-family:'Inter',system-ui,sans-serif;line-height:1.6}
+    body{display:grid;place-items:center;padding:var(--gap)}
+    .card{
+      max-width:var(--max-width);width:100%;padding:calc(var(--gap)*1.25);
+      background:rgba(255,255,255,.05);border-radius:var(--radius);
+      box-shadow:0 4px 24px rgba(0,0,0,.5);display:grid;gap:var(--gap)
+    }
+    h1{font-weight:600;font-size:2rem;letter-spacing:.2px}
+    .tagline{color:var(--fg-muted)}
+    p{font-weight:300;opacity:.95}
+    a.email{color:var(--primary);font-weight:600;text-decoration:none}
+    a.email:hover{text-decoration:underline}
+    hr{border:none;height:1px;background:rgba(255,255,255,.1);margin:.5rem 0}
+    h2{font-size:1.15rem;font-weight:600;margin-bottom:.25rem}
+    section p{margin-top:.25rem;opacity:.9}
+    ul{margin-top:.5rem;padding-left:1.1rem}
+    li{margin:.35rem 0;color:var(--fg-muted)}
+    .muted{color:var(--fg-muted)}
+    .kicker{font-size:.9rem;color:var(--fg-muted)}
+    .pill{display:inline-block;padding:.15rem .5rem;border:1px solid rgba(255,255,255,.15);
+      border-radius:999px;font-size:.75rem;color:var(--fg-muted)}
+    .footer{font-size:.85rem;color:var(--fg-muted)}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>HitMacros</h1>
+      <p class="tagline">Simple daily meal planning to hit protein & macro targets.</p>
+    </header>
+
+    <section>
+      <h2>Support</h2>
+      <p>Questions, feedback, or bug reports?</p>
+      <p><a href="mailto:support@iphonehobby.com" class="email">support@iphonehobby.com</a></p>
+      <p class="kicker">Please include your iOS version and a short description of what you did before the issue appeared.</p>
+    </section>
+
+    <hr />
+
+    <section>
+      <h2>Quick FAQ</h2>
+      <ul>
+        <li><strong>How do I generate a plan?</strong> Set your calorie/macros ranges, then tap <em>Generate</em>. Pin any result to <em>Today</em> to track progress.</li>
+        <li><strong>No plan found?</strong> Widen ranges, add a few more foods to your pantry, increase the <em>Max servings</em> limit, or use smaller portions—then try again.</li>
+        <li><strong>Sync across devices?</strong> Enable iCloud on your device. HitMacros uses Apple’s CloudKit to sync foods and plans with your Apple ID.</li>
+        <li><strong>Import/Export CSV?</strong> Use the Import/Export screen to back up or batch edit your pantry in a spreadsheet.</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <section>
+      <h2>Privacy Policy <span class="pill">Last updated: August 9, 2025</span></h2>
+      <p><strong>We don’t collect personal data, run ads, or use third-party analytics.</strong></p>
+      <p>All data you create (foods, plans, settings) is stored on your device. If iCloud is enabled, the app uses <strong>Apple CloudKit</strong> to sync that data privately with your Apple ID. We (the developer) do not have access to your iCloud content.</p>
+      <p><strong>Diagnostics.</strong> If you opt in to Apple’s system analytics or share crash reports, Apple may provide anonymized diagnostics. We don’t add our own trackers.</p>
+      <p><strong>Data control.</strong> You can delete your data at any time by removing items in the app, deleting the app, or managing iCloud storage in Settings. For CloudKit data, removal is tied to your Apple ID and device settings.</p>
+      <p><strong>Children.</strong> The app is intended for general use and does not knowingly collect data from children.</p>
+      <p><strong>Changes.</strong> We may update this policy as the app evolves. We’ll update the date above when we do.</p>
+      <p>Questions about privacy? Email <a href="mailto:support@iphonehobby.com" class="email">support@iphonehobby.com</a>.</p>
+    </section>
+
+    <footer class="footer">
+      © 2025 HitMacros — Phones and Computers. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
